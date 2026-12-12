@@ -43,7 +43,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | icon | include image url (only image link are supported) | string | - | - | × |
 | size | QRCode size | number | 160 | - | × |
 | iconSize | include image size | number \| { width: number; height: number } | 40 | 5.19.0 | × |
-| color | QRCode Color | string | `#000` | - | × |
+| color | QRCode Color | string | `rgba(0,0,0,0.88)` | - | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - | 6.0.0 | 6.0.0 |
 | bgColor | QRCode Background Color | string | `transparent` | 5.5.0 | × |
 | marginSize | Quiet zone size (in modules). `0` means no margin | number | `0` | 6.2.0 | × |

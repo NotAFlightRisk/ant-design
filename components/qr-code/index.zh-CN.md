@@ -44,7 +44,7 @@ group:
 | icon | 二维码中图片的地址（目前只支持图片地址） | string | - | - | × |
 | size | 二维码大小 | number | 160 | - | × |
 | iconSize | 二维码中图片的大小 | number \| { width: number; height: number } | 40 | 5.19.0 | × |
-| color | 二维码颜色 | string | `#000` | - | × |
+| color | 二维码颜色 | string | `rgba(0,0,0,0.88)` | - | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - | 6.0.0 | 6.0.0 |
 | bgColor | 二维码背景颜色 | string | `transparent` | 5.5.0 | × |
 | marginSize | 留白（安静区）大小（单位为模块数），`0` 表示无留白 | number | `0` | 6.2.0 | × |
